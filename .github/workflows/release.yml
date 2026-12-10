@@ -184,7 +184,7 @@ jobs:
 
       - name: Build with pi-gen
         id: pigen
-        uses: usimd/pi-gen-action@cec66cba86bdcd23984e6a79ea4e9251d90bc798 # v1
+        uses: usimd/pi-gen-action@563dc176d42d631b9c36d0e5bf00c90f23e99bc5 # v2.0.1
         with:
           image-name: fieldlink-kiosk
           pi-gen-version: arm64
